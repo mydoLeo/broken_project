@@ -1,0 +1,5 @@
+MODE=PROD
+SECRET_KEY=
+TIMEOUT=30
+DEFAULT_USER=guest
+#,dldldldlld
